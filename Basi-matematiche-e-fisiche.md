@@ -1,3 +1,8 @@
+# Odometria
+* [odometria con Arduino](http://andrewjkramer.net/arduino-odometry/)
+* [odometria Tutorial](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-186-mobile-autonomous-systems-laboratory-january-iap-2005/study-materials/odomtutorial.pdf)
+
+
 # una collezione di riferimenti
 
 testo di ricerca "three wheels robot model simulink"
